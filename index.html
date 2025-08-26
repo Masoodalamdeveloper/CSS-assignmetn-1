@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <style>
+    
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url(Images/istockphoto-521262993-612x612.jpg) no-repeat center/cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    
+    .contact-box {
+      background: #2c2f96;
+      color: white;
+      padding: 40px;
+      border-radius: 8px;
+      width: 400px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+      border: 3px solid #00c6ff;
+    }
+
+    .contact-box h1 {
+      margin-bottom: 10px;
+      font-size: 40px;
+      letter-spacing: 1px;
+    }
+
+    .contact-box p {
+      font-size: 14px;
+      margin-bottom: 30px;
+      color: #dcdcdc;
+    }
+
+    
+    .contact-box input,
+    .contact-box textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-bottom: 2px solid #00c6ff;
+      background: transparent;
+      color: white;
+      outline: none;
+      font-size: 14px;
+    }
+
+    
+    .contact-box input::placeholder,
+    .contact-box textarea::placeholder {
+      color: #a5c9ff;
+    }
+
+   
+    .contact-box button {
+      margin-top: 20px;
+      padding: 12px 30px;
+      border: 2px solid #00c6ff;
+      background: transparent;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-box button:hover {
+      background: #00c6ff;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="contact-box">
+    <h1>CONTACT US</h1>
+    <p>We’re here to help! If you have any questions, feedback, or need assistance, feel free to reach out to us.</p>
+    
+    <form>
+      <input type="text" placeholder="Enter Your Name" required>
+      <input type="email" placeholder="Enter Your E-Mail" required>
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">SUBMIT →</button>
+    </form>
+  </div>
+
+</body>
+</html>
